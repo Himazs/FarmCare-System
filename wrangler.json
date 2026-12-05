@@ -1,0 +1,14 @@
+{
+  "name": "farmcare-system",
+  "main": "worker.js",
+  "compatibility_date": "2026-10-23",
+  "account_id": "13846494c5fb171202b45b8e0037b4c6",
+  "workers_dev": true,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "farmcare-db",
+      "database_id": "3dc424f2-6a67-4ac9-8a32-e12b78a8139e"
+    }
+  ]
+}
